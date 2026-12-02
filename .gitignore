@@ -1,0 +1,8 @@
+*.ofx
+*.ofx.bundle/
+*.pdb
+*.lib
+*.obj
+*.exp
+.zig-cache/
+zig-out/
